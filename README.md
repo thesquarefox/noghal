@@ -22,3 +22,25 @@ We never made it.
 But now, the documents are free for all, so if you want to continue our journey, please do!
 
 BTW: Our team was named *Harbinger Entertainment*. And the word *Harbinger* we got from a dictionary with about 300.000 entries by rolling 26 various dices (from D4 to D20s) for the page and the word.
+
+## Pictures
+
+### Techdemo Screenshots - Games Convention 2003
+
+![Noghal techdemo screenshot 1](pictures/screen1.jpg)
+![Noghal techdemo screenshot 2](pictures/screen2.jpg)
+![Noghal techdemo screenshot 3](pictures/screen3.jpg)
+![Noghal techdemo screenshot 4](pictures/screen4.jpg)
+![Noghal techdemo screenshot 5](pictures/screen5.jpg)
+![Noghal techdemo screenshot 6](pictures/screen6.jpg)
+![Noghal techdemo screenshot 7](pictures/screen7.jpg)
+![Noghal techdemo screenshot 8](pictures/screen8.jpg)
+
+### Final Art Style - End 2003
+
+![Noghal concept shot, 3 September 2003](pictures/pic_of_week-03_09_03_big.jpg)
+![Noghal concept shot, 10 September 2003](pictures/pic_of_week-10_09_03_big.jpg)
+![Noghal concept shot, 17 September 2003](pictures/pic_of_week-17_09_03_big.jpg)
+![Noghal concept shot, 26 September 2003](pictures/pic_of_week-26_09_03_big.jpg)
+![Noghal concept shot, 2 October 2003](pictures/pic_of_week-02_10_03_big.jpg)
+![Noghal concept shot, 8 October 2003](pictures/pic_of_week-08_10_03_big.jpg)
