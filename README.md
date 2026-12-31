@@ -27,20 +27,38 @@ BTW: Our team was named *Harbinger Entertainment*. And the word *Harbinger* we g
 
 ### Techdemo Screenshots - Games Convention 2003
 
-![Noghal techdemo screenshot 1](pictures/screen1.jpg)
-![Noghal techdemo screenshot 2](pictures/screen2.jpg)
-![Noghal techdemo screenshot 3](pictures/screen3.jpg)
-![Noghal techdemo screenshot 4](pictures/screen4.jpg)
-![Noghal techdemo screenshot 5](pictures/screen5.jpg)
-![Noghal techdemo screenshot 6](pictures/screen6.jpg)
-![Noghal techdemo screenshot 7](pictures/screen7.jpg)
-![Noghal techdemo screenshot 8](pictures/screen8.jpg)
+<table>
+  <tr>
+    <td><img src="pictures/screen1.jpg" alt="Noghal techdemo screenshot 1"></td>
+    <td><img src="pictures/screen2.jpg" alt="Noghal techdemo screenshot 2"></td>
+  </tr>
+  <tr>
+    <td><img src="pictures/screen3.jpg" alt="Noghal techdemo screenshot 3"></td>
+    <td><img src="pictures/screen4.jpg" alt="Noghal techdemo screenshot 4"></td>
+  </tr>
+  <tr>
+    <td><img src="pictures/screen5.jpg" alt="Noghal techdemo screenshot 5"></td>
+    <td><img src="pictures/screen6.jpg" alt="Noghal techdemo screenshot 6"></td>
+  </tr>
+  <tr>
+    <td><img src="pictures/screen7.jpg" alt="Noghal techdemo screenshot 7"></td>
+    <td><img src="pictures/screen8.jpg" alt="Noghal techdemo screenshot 8"></td>
+  </tr>
+</table>
 
-### Final Art Style - End 2003
+### Final Art Style - End of 2003
 
-![Noghal concept shot, 3 September 2003](pictures/pic_of_week-03_09_03_big.jpg)
-![Noghal concept shot, 10 September 2003](pictures/pic_of_week-10_09_03_big.jpg)
-![Noghal concept shot, 17 September 2003](pictures/pic_of_week-17_09_03_big.jpg)
-![Noghal concept shot, 26 September 2003](pictures/pic_of_week-26_09_03_big.jpg)
-![Noghal concept shot, 2 October 2003](pictures/pic_of_week-02_10_03_big.jpg)
-![Noghal concept shot, 8 October 2003](pictures/pic_of_week-08_10_03_big.jpg)
+<table>
+  <tr>
+    <td><img src="pictures/pic_of_week-03_09_03_big.jpg" alt="Noghal concept shot, 3 September 2003"></td>
+    <td><img src="pictures/pic_of_week-10_09_03_big.jpg" alt="Noghal concept shot, 10 September 2003"></td>
+  </tr>
+  <tr>
+    <td><img src="pictures/pic_of_week-17_09_03_big.jpg" alt="Noghal concept shot, 17 September 2003"></td>
+    <td><img src="pictures/pic_of_week-26_09_03_big.jpg" alt="Noghal concept shot, 26 September 2003"></td>
+  </tr>
+  <tr>
+    <td><img src="pictures/pic_of_week-02_10_03_big.jpg" alt="Noghal concept shot, 2 October 2003"></td>
+    <td><img src="pictures/pic_of_week-08_10_03_big.jpg" alt="Noghal concept shot, 8 October 2003"></td>
+  </tr>
+</table>
