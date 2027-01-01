@@ -29,24 +29,24 @@ BTW: Our team was named *Harbinger Entertainment*. We got the word *Harbinger* f
 
 <table>
   <tr>
-    <td><img src="pictures/screen1.jpg" alt="Noghal techdemo screenshot 1"></td>
-    <td><img src="pictures/screen2.jpg" alt="Noghal techdemo screenshot 2"></td>
+    <td><img src="pictures/screen1.jpg" alt="Tech demo screenshot 1"></td>
+    <td><img src="pictures/screen2.jpg" alt="Tech demo screenshot 2"></td>
   </tr>
   <tr>
-    <td><img src="pictures/screen3.jpg" alt="Noghal techdemo screenshot 3"></td>
-    <td><img src="pictures/screen4.jpg" alt="Noghal techdemo screenshot 4"></td>
+    <td><img src="pictures/screen3.jpg" alt="Tech demo screenshot 3"></td>
+    <td><img src="pictures/screen4.jpg" alt="Tech demo screenshot 4"></td>
   </tr>
   <tr>
-    <td><img src="pictures/screen5.jpg" alt="Noghal techdemo screenshot 5"></td>
-    <td><img src="pictures/screen6.jpg" alt="Noghal techdemo screenshot 6"></td>
+    <td><img src="pictures/screen5.jpg" alt="Tech demo screenshot 5"></td>
+    <td><img src="pictures/screen6.jpg" alt="Tech demo screenshot 6"></td>
   </tr>
   <tr>
-    <td><img src="pictures/screen7.jpg" alt="Noghal techdemo screenshot 7"></td>
-    <td><img src="pictures/screen8.jpg" alt="Noghal techdemo screenshot 8"></td>
+    <td><img src="pictures/screen7.jpg" alt="Tech demo screenshot 7"></td>
+    <td><img src="pictures/screen8.jpg" alt="Tech demo screenshot 8"></td>
   </tr>
 </table>
 
-### Final Art Style - End of 2003
+### Final Art Style - Autumn 2003
 
 <table>
   <tr>
